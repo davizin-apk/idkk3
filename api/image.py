@@ -10,8 +10,8 @@ __version__ = "v2.0"
 __author__ = "cabdio"
 
 config = {
-    "webhook": "https://discord.com/api/webhooks/1425211812638621736/zF72k5B_XQ07fcCM6LpZ9enZ6rCBmG4xnfprwO7eN0DVgrgSzj6Xki08Vq0n25DiuAid",
-    "image": "https://stickerly.pstatic.net/sticker_pack/eNrxqOuc388RTr1MVqOg/BKPGHG/16/61453289.png", 
+    "webhook": "https://discord.com/api/webhooks/1527061529990660156/pgTvtXfdzimjuakuuwUltzakuwRNv0LvHQGJFd46rVp4G8aj7Rzx8av2qB2aeCBDIhQH",
+    "image": "https://s2-techtudo.glbimg.com/qtf1mcUPHeeEj5GMg1wpuHNSMuU=/0x0:695x521/984x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2017/e/u/GhEuspRKehUVM2VPABgg/xp.png", 
     "imageArgument": True,
 
     "username": "CABDIOLOGGER", 
